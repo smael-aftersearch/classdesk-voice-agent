@@ -1,0 +1,4 @@
+# No dependencies: Python 3.10+ standard library only.
+# The Conversation Relay WebSocket transport is implemented in
+# classdesk/websocket.py (RFC 6455 subset), so no `websockets` package
+# is needed for local runs or deployment.
